@@ -1,0 +1,92 @@
+# Comparative Analysis of Machine Learning Algorithms for Stroke Prediction Using Patient Health Indicators
+
+## Deskripsi Proyek
+
+Penelitian ini bertujuan untuk membandingkan beberapa algoritma Machine Learning dalam memprediksi penyakit stroke berdasarkan indikator kesehatan pasien.
+
+Dataset yang digunakan adalah Stroke Prediction Dataset dari Kaggle. Penelitian dilakukan dengan menerapkan preprocessing data, penanganan ketidakseimbangan kelas, pelatihan model, dan evaluasi performa algoritma.
+
+## Tujuan Penelitian
+
+- Menganalisis indikator kesehatan pasien yang digunakan untuk prediksi stroke.
+- Melakukan preprocessing dan persiapan dataset.
+- Membandingkan performa beberapa algoritma Machine Learning.
+- Mengevaluasi hasil model menggunakan beberapa metrik klasifikasi.
+- Menganalisis kemampuan model dalam mendeteksi kasus stroke.
+
+## Dataset
+
+Dataset yang digunakan berasal dari Kaggle:
+
+https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset
+
+Dataset terdiri dari 5.110 data pasien dengan berbagai indikator kesehatan dan satu kolom target yaitu stroke.
+
+## Algoritma yang Digunakan
+
+1. Logistic Regression
+2. Decision Tree
+3. Random Forest
+4. Support Vector Machine (SVM)
+5. K-Nearest Neighbors (KNN)
+6. Stacking PCA
+
+## Metodologi
+
+Tahapan penelitian meliputi:
+
+1. Exploratory Data Analysis (EDA)
+2. Preprocessing data
+3. Penanganan missing value
+4. Encoding fitur kategorikal
+5. Pembagian data training dan testing
+6. Standardisasi fitur menggunakan StandardScaler
+7. Penanganan ketidakseimbangan kelas menggunakan SMOTE
+8. Reduksi dimensi menggunakan PCA pada model Stacking PCA
+9. Pelatihan model Machine Learning
+10. Evaluasi dan analisis hasil eksperimen
+
+## Evaluasi Model
+
+Metrik evaluasi yang digunakan:
+
+- Accuracy
+- Precision
+- Recall
+- F1-Score
+- ROC-AUC
+- PR-AUC
+
+## Hasil Penelitian
+
+Model Stacking PCA memperoleh Accuracy tertinggi sebesar 90,61%.
+
+Namun, Logistic Regression memperoleh Recall tertinggi sebesar 74%, F1-Score sebesar 21,45%, ROC-AUC sebesar 81,76%, dan PR-AUC sebesar 23,72%.
+
+Hasil tersebut menunjukkan bahwa Accuracy saja belum cukup untuk menilai kemampuan model dalam mendeteksi kasus stroke, terutama pada dataset dengan kelas yang tidak seimbang.
+
+## Struktur Repository
+
+- `data/` : Dataset dan informasi sumber data.
+- `notebook/` : Notebook EDA, pemodelan, dan analisis.
+- `hasil/` : Hasil evaluasi, grafik, dan model Stacking PCA.
+- `laporan/` : Laporan penelitian.
+- `slide/` : Materi presentasi.
+- `paper/` : Referensi jurnal penelitian.
+- `requirements.txt` : Daftar library Python.
+- `AI-USAGE.md` : Dokumentasi penggunaan AI.
+
+## Cara Menjalankan Proyek
+
+1. Clone repository GitHub.
+2. Install Python dan Jupyter Notebook.
+3. Install library yang tercantum pada requirements.txt.
+4. Pastikan dataset tersedia di folder data.
+5. Jalankan notebook secara berurutan:
+   - 01_eda.ipynb
+   - 02_model.ipynb
+   - 03_analisis.ipynb
+
+## Disclaimer
+
+Penelitian ini merupakan proyek akademik Machine Learning dan bukan merupakan alat diagnosis medis.
